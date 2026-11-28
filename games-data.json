@@ -34837,6 +34837,36 @@
 
           
   {
+    "id": "1759150",
+    "title": "Space Control",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1759150/3072213992687447835d32eb5b182a139cb5d77c/header.jpg?t=1787902448",
+    "opinionsCount": 1,
+    "averages": {
+        "steamVR":  null ,
+        
+        "monado":  null ,
+        
+        "alvr":  null ,
+        
+        "wivrn": 
+          
+          
+          
+          
+            
+              
+              
+              
+            
+          
+          1
+        
+    }
+  },
+
+
+          
+  {
     "id": "1759710",
     "title": "MocapForAll",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1759710/header.jpg?t=1647507896",
@@ -63523,6 +63553,36 @@
         "alvr":  null ,
         
         "wivrn":  null 
+    }
+  },
+
+
+          
+  {
+    "id": "2981220",
+    "title": "Forefront",
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2981220/298dddf5fdb7f091f7cc863b7f572e1e9df23dce/header.jpg?t=1793306914",
+    "opinionsCount": 1,
+    "averages": {
+        "steamVR":  null ,
+        
+        "monado":  null ,
+        
+        "alvr":  null ,
+        
+        "wivrn": 
+          
+          
+          
+          
+            
+              
+              
+              
+            
+          
+          1
+        
     }
   },
 
