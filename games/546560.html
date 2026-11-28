@@ -51,6 +51,142 @@
 
 
     
+        
+        
+        
+    
+    
+    
+
+    
+
+    
+
+    
+        
+        
+        
+    
+    
+    
+
+    
+
+    
+
+    
+    
+    
+
+    
+
+    
+        
+        
+        
+    
+
+    
+    
+    
+
+    
+
+    
+        
+        
+        
+    
+
+    
+        
+        
+        
+    
+    
+    
+
+    
+        
+        
+        
+    
+
+    
+        
+        
+        
+    
+
+    
+        
+        
+        
+    
+    
+    
+
+    
+        
+        
+        
+    
+
+    
+        
+        
+        
+    
+
+    
+    
+    
+
+    
+
+    
+        
+        
+        
+    
+
+    
+        
+        
+        
+    
+    
+    
+
+    
+
+    
+
+    
+    
+    
+
+    
+
+    
+        
+        
+        
+    
+
+    
+        
+        
+        
+    
+    
+    
+
+    
+
+    
+
+    
     
     
 
@@ -413,6 +549,644 @@
 </div>
 
 <div class="container games-container" data-pagefind-ignore>
+
+    <article class="game-card opinion-card">
+        <div class="game-info">
+            <div class="user-content"> 
+                <img  src="https://github.com/DanDagadita.png" alt="Descripción de DanDagadita">
+                <a href= "https://github.com/DanDagadita"> DanDagadita </a>
+            </div>
+            
+            <p data-pagefind-ignore><p>Works well: laptop</p>
+<ul>
+<li>CachyOS, kernel 7.3.4-1-cachyos, KDE Plasma 6 on Wayland</li>
+<li>RTX 2060 Mobile (6 GB), nvidia-open 620.70.06, i7-10750H</li>
+<li>SteamVR beta 2.19.x, Oasis driver, Alyx native Linux version (no Proton), lowest settings (medium works very well too, and very high but in certain levels it sttuters), resolution about 142% (auto), 90 Hz</li>
+<li>&quot;useFacetRenderer&quot;: true in steamvr.vrsettings</li>
+<li>Direct mode works through KWin's Wayland lease. Performance is spectacular.</li>
+<li>It sometimes crashes, for example when a barnacle vomits. Alyx segfaults in <a href="http://libscenesystem.so">libscenesystem.so</a>, then SteamVR's vrcompositor segfaults too. Once the NVIDIA driver also logged NVRM: dmaAllocMapping_GM107: can't update VA space and Xid 39 for hlvr.<br>
+Partly works: PC</li>
+<li>CachyOS, kernel 7.3.4-1-cachyos, KDE Plasma 6 on Wayland</li>
+<li>GTX 1070 Ti, nvidia-580xx 580.196.07 (closed modules, the legacy series for Pascal cards), i5-8600K</li>
+<li>Direct mode works through the Wayland lease.</li>
+<li>With Facet off: SteamVR runs at 6-7 ms, but vrcompositor segfaults inside libnvidia-glcore.so.580.196.07 the moment Alyx starts. That happens with both the native version and Proton Experimental, and shows as SteamVR error -203.</li>
+<li>With Facet on: no crash. SteamVR is slower (about 24 ms), but Alyx native runs on Ultra at about 11 ms on average (on very high settings, about the same performance (a bit lower) as the laptop). Alyx under Proton Experimental also ran, but the map loaded extremely slowly up to the point it would not load at all.</li>
+<li>Overall, it works, but I stuck with the laptop because of the HDMI port placement<br>
+Setup notes that may help others</li>
+<li>udev rule for the controllers: the wiki's rules don't cover the controllers over Bluetooth (045e:065b). Oasis couldn't open them until I added:<br>
+<code>KERNEL==&quot;hidraw*&quot;, KERNELS==&quot;0005:045E:065B.*&quot;, MODE=&quot;0666&quot;, TAG+=&quot;uaccess&quot;</code></li>
+<li>SteamVR Home &quot;unknown error&quot;: <a href="http://steamtours.sh">steamtours.sh</a> hard-codes ~/.steam/bin/steam-runtime/run.sh, which the new Steam client layout no longer has. Fix:<br>
+<code>ln -sfn ../steamapps/common/LegacySteamRuntime/steam-runtime ~/.local/share/Steam/steamrt32/steam-runtime</code></li>
+<li>Controllers switching off when they vibrate: the issue was old NiMH cells, about 8 years old. Fresh batteries fixed that issue.</li>
+<li>Bluetooth: applied the wiki's fixes (autosuspend off, FastConnectable). After pairing, let the controller connect itself with the Windows button, because connect from the PC often fails with br-connection-create-socket. Each controller remembers only one PC.<br>
+Also see: <a href="https://github.com/mbucchia/Oasis-Driver-for-Windows-Mixed-Reality/wiki#quickstart-for-linuxsteamos">https://github.com/mbucchia/Oasis-Driver-for-Windows-Mixed-Reality/wiki#quickstart-for-linuxsteamos</a></li>
+</ul>
+</p>
+            <p></p>
+            <p></p>
+        </div>
+
+        <div class="rating-container" data-pagefind-weight="7">
+            <table class="rating-table">
+                <tr>
+                    <td class="rating-text">SteamVR</td>
+                    <td class="rating-text">Monado</td>
+                    <td class="rating-text">ALVR</td>
+                    <td class="rating-text">WiVRn</td>
+                </tr>
+                <tr>
+
+
+                    <td>
+                        
+                        
+                            <i class="rating rating-1 fa-solid fa-face-laugh-beam icon-dark icon-size" title="Rating: Perfect"></i>
+                        
+                    </td>
+
+                    <td>
+                        
+                            <i class="rating rating-unknown fa-solid fa-circle-question icon-dark icon-size" ></i>
+                        
+                    </td>
+
+                    <td>
+                        
+                            <i class="rating rating-unknown fa-solid fa-circle-question icon-dark icon-size" ></i>
+                        
+                    </td>
+
+                    <td>
+                        
+                            <i class="rating rating-unknown fa-solid fa-circle-question icon-dark icon-size" ></i>
+                        
+                    </td>
+                </tr>
+            </table>
+
+            <div class="device-info">
+                <p><strong>Device:</strong> Acer Windows Mixed Reality AH101 + motion controllers</p>
+                <p><strong>GPU:</strong> Nvidia</p>
+                <p><strong>Distro:</strong> CachyOS / Arch</p>
+                <p><strong>Date:</strong> November 15, 2026</p>
+            </div>
+        </div>
+    </article>
+
+    <article class="game-card opinion-card">
+        <div class="game-info">
+            <div class="user-content"> 
+                <img  src="https://github.com/ubuntuxp.png" alt="Descripción de ubuntuxp">
+                <a href= "https://github.com/ubuntuxp"> ubuntuxp </a>
+            </div>
+            
+            <p data-pagefind-ignore><p>When using the native build, you may have to rename/delete <code>game/hlvr/models/ui/dioramas/</code>. Failing to do so may result in the game crashing on loading certain maps.</p>
+</p>
+            <p></p>
+            <p></p>
+        </div>
+
+        <div class="rating-container" data-pagefind-weight="7">
+            <table class="rating-table">
+                <tr>
+                    <td class="rating-text">SteamVR</td>
+                    <td class="rating-text">Monado</td>
+                    <td class="rating-text">ALVR</td>
+                    <td class="rating-text">WiVRn</td>
+                </tr>
+                <tr>
+
+
+                    <td>
+                        
+                        
+                            <i class="rating rating-2 fa-solid fa-face-smile icon-dark icon-size" title="Rating: Requires manual configuration"></i>
+                        
+                    </td>
+
+                    <td>
+                        
+                            <i class="rating rating-unknown fa-solid fa-circle-question icon-dark icon-size" ></i>
+                        
+                    </td>
+
+                    <td>
+                        
+                            <i class="rating rating-unknown fa-solid fa-circle-question icon-dark icon-size" ></i>
+                        
+                    </td>
+
+                    <td>
+                        
+                            <i class="rating rating-unknown fa-solid fa-circle-question icon-dark icon-size" ></i>
+                        
+                    </td>
+                </tr>
+            </table>
+
+            <div class="device-info">
+                <p><strong>Device:</strong> Oculus Rift CV1</p>
+                <p><strong>GPU:</strong> AMD</p>
+                <p><strong>Distro:</strong> Guix System</p>
+                <p><strong>Date:</strong> November 14, 2026</p>
+            </div>
+        </div>
+    </article>
+
+    <article class="game-card opinion-card">
+        <div class="game-info">
+            <div class="user-content"> 
+                <img  src="https://github.com/oomer-1.png" alt="Descripción de oomer-1">
+                <a href= "https://github.com/oomer-1"> oomer-1 </a>
+            </div>
+            
+            <p data-pagefind-ignore><p>I tried 3 different proton ge versions, the most it does is show the valve logo then crashes a few seconds later.</p>
+</p>
+            <p></p>
+            <p></p>
+        </div>
+
+        <div class="rating-container" data-pagefind-weight="7">
+            <table class="rating-table">
+                <tr>
+                    <td class="rating-text">SteamVR</td>
+                    <td class="rating-text">Monado</td>
+                    <td class="rating-text">ALVR</td>
+                    <td class="rating-text">WiVRn</td>
+                </tr>
+                <tr>
+
+
+                    <td>
+                        
+                            <i class="rating rating-unknown fa-solid fa-circle-question icon-dark icon-size" ></i>
+                        
+                    </td>
+
+                    <td>
+                        
+                            <i class="rating rating-unknown fa-solid fa-circle-question icon-dark icon-size" ></i>
+                        
+                    </td>
+
+                    <td>
+                        
+                            <i class="rating rating-unknown fa-solid fa-circle-question icon-dark icon-size" ></i>
+                        
+                    </td>
+
+                    <td>
+                        
+                            <i class="rating rating-5 fa-solid fa-face-angry icon-dark icon-size" title="Rating: Crashes or won&#39;t start"></i>
+                        
+                    </td>
+                </tr>
+            </table>
+
+            <div class="device-info">
+                <p><strong>Device:</strong> Meta Quest 3</p>
+                <p><strong>GPU:</strong> _No response_</p>
+                <p><strong>Distro:</strong> Cachyos</p>
+                <p><strong>Date:</strong> July 27, 2026</p>
+            </div>
+        </div>
+    </article>
+
+    <article class="game-card opinion-card">
+        <div class="game-info">
+            <div class="user-content"> 
+                <img  src="https://github.com/CO1DBYT3.png" alt="Descripción de CO1DBYT3">
+                <a href= "https://github.com/CO1DBYT3"> CO1DBYT3 </a>
+            </div>
+            
+            <p data-pagefind-ignore><p>played for hours and working fine so far with zero issues.<br>
+OS: Bazzite<br>
+KERNEL: 7.0.9-ogc3.2.fc44.x86_64<br>
+CPU: AMD Ryzen 7 7800X3D 8-Core<br>
+GPU: AMD Radeon RX 9070 XT (radeonsi, gfx1201,<br>
+ACO, DRM 3.64, 7.0.9-ogc3.2.fc44.x86_64)<br>
+GPU DRIVER: 4.6 Mesa 26.1.3<br>
+RAM: 31 GB</p>
+</p>
+            <p></p>
+            <p></p>
+        </div>
+
+        <div class="rating-container" data-pagefind-weight="7">
+            <table class="rating-table">
+                <tr>
+                    <td class="rating-text">SteamVR</td>
+                    <td class="rating-text">Monado</td>
+                    <td class="rating-text">ALVR</td>
+                    <td class="rating-text">WiVRn</td>
+                </tr>
+                <tr>
+
+
+                    <td>
+                        
+                            <i class="rating rating-unknown fa-solid fa-circle-question icon-dark icon-size" ></i>
+                        
+                    </td>
+
+                    <td>
+                        
+                            <i class="rating rating-unknown fa-solid fa-circle-question icon-dark icon-size" ></i>
+                        
+                    </td>
+
+                    <td>
+                        
+                            <i class="rating rating-unknown fa-solid fa-circle-question icon-dark icon-size" ></i>
+                        
+                    </td>
+
+                    <td>
+                        
+                            <i class="rating rating-1 fa-solid fa-face-laugh-beam icon-dark icon-size" title="Rating: Perfect"></i>
+                        
+                    </td>
+                </tr>
+            </table>
+
+            <div class="device-info">
+                <p><strong>Device:</strong> Meta Quest 2</p>
+                <p><strong>GPU:</strong> AMD</p>
+                <p><strong>Distro:</strong> Bazzite 44</p>
+                <p><strong>Date:</strong> July 12, 2026</p>
+            </div>
+        </div>
+    </article>
+
+    <article class="game-card opinion-card">
+        <div class="game-info">
+            <div class="user-content"> 
+                <img  src="https://github.com/lux01sv.png" alt="Descripción de lux01sv">
+                <a href= "https://github.com/lux01sv"> lux01sv </a>
+            </div>
+            
+            <p data-pagefind-ignore><p>in the native build alyx fps lower than in proton, I don't know why it's like that...<br>
+I had to tinker a little with wivrn, the latest version of the XRaiser does not work correctly with the controllers, I had to make a git checkout to the correct version. I won’t tell you exactly which one, Ai will help you😄 loading screens don't work, but FPS is bigger than native steamvr</p>
+</p>
+            <p></p>
+            <p></p>
+        </div>
+
+        <div class="rating-container" data-pagefind-weight="7">
+            <table class="rating-table">
+                <tr>
+                    <td class="rating-text">SteamVR</td>
+                    <td class="rating-text">Monado</td>
+                    <td class="rating-text">ALVR</td>
+                    <td class="rating-text">WiVRn</td>
+                </tr>
+                <tr>
+
+
+                    <td>
+                        
+                        
+                            <i class="rating rating-1 fa-solid fa-face-laugh-beam icon-dark icon-size" title="Rating: Perfect"></i>
+                        
+                    </td>
+
+                    <td>
+                        
+                            <i class="rating rating-unknown fa-solid fa-circle-question icon-dark icon-size" ></i>
+                        
+                    </td>
+
+                    <td>
+                        
+                            <i class="rating rating-1 fa-solid fa-face-laugh-beam icon-dark icon-size" title="Rating: Perfect"></i>
+                        
+                    </td>
+
+                    <td>
+                        
+                            <i class="rating rating-2 fa-solid fa-face-smile icon-dark icon-size" title="Rating: Requires manual configuration"></i>
+                        
+                    </td>
+                </tr>
+            </table>
+
+            <div class="device-info">
+                <p><strong>Device:</strong> Oculus Quest 3</p>
+                <p><strong>GPU:</strong> AMD</p>
+                <p><strong>Distro:</strong> Arch Linux</p>
+                <p><strong>Date:</strong> May 17, 2026</p>
+            </div>
+        </div>
+    </article>
+
+    <article class="game-card opinion-card">
+        <div class="game-info">
+            <div class="user-content"> 
+                <img  src="https://github.com/gordoncheong.png" alt="Descripción de gordoncheong">
+                <a href= "https://github.com/gordoncheong"> gordoncheong </a>
+            </div>
+            
+            <p data-pagefind-ignore><p>Native Build: Unplayable. Crashes after starting a new game or loading a save.<br>
+Windows Build: Works great with GE-Proton 9-27. Cannot use any Proton 10 variant as the game will crash immediately.<br>
+SteamVR: Unplayable. Frequent crashes.<br>
+ALVR: Can run perfectly for a while before SteamVR crashes.<br>
+WiVRn: Runs perfectly with both OpenComposite and xrizer.<br>
+Kernel: 6.19.8-200.fc43.x86_64<br>
+CPU: Intel Core i5-13600K<br>
+GPU: AMD Radeon RX 9070 XT<br>
+Mesa 25.3.6<br>
+GE-Proton 9-27<br>
+SteamVR Dec-22-2025<br>
+WiVRn 26.2.3 + xrizer nightly 2026-03-19</p>
+</p>
+            <p></p>
+            <p></p>
+        </div>
+
+        <div class="rating-container" data-pagefind-weight="7">
+            <table class="rating-table">
+                <tr>
+                    <td class="rating-text">SteamVR</td>
+                    <td class="rating-text">Monado</td>
+                    <td class="rating-text">ALVR</td>
+                    <td class="rating-text">WiVRn</td>
+                </tr>
+                <tr>
+
+
+                    <td>
+                        
+                        
+                            <i class="rating rating-5 fa-solid fa-face-angry icon-dark icon-size" title="Rating: Crashes or won&#39;t start"></i>
+                        
+                    </td>
+
+                    <td>
+                        
+                            <i class="rating rating-unknown fa-solid fa-circle-question icon-dark icon-size" ></i>
+                        
+                    </td>
+
+                    <td>
+                        
+                            <i class="rating rating-3 fa-solid fa-face-meh icon-dark icon-size" title="Rating: Playable with graphical/controller issues"></i>
+                        
+                    </td>
+
+                    <td>
+                        
+                            <i class="rating rating-1 fa-solid fa-face-laugh-beam icon-dark icon-size" title="Rating: Perfect"></i>
+                        
+                    </td>
+                </tr>
+            </table>
+
+            <div class="device-info">
+                <p><strong>Device:</strong> Meta Quest 3S</p>
+                <p><strong>GPU:</strong> AMD</p>
+                <p><strong>Distro:</strong> Fedora Linux 43 (KDE Plasma Desktop Edition) x86_64</p>
+                <p><strong>Date:</strong> March 21, 2026</p>
+            </div>
+        </div>
+    </article>
+
+    <article class="game-card opinion-card">
+        <div class="game-info">
+            <div class="user-content"> 
+                <img  src="https://github.com/harsanyialex.png" alt="Descripción de harsanyialex">
+                <a href= "https://github.com/harsanyialex"> harsanyialex </a>
+            </div>
+            
+            <p data-pagefind-ignore><p>The window opens with Valve logo in the monitor and black screen in the headset and crashes after a second.</p>
+</p>
+            <p></p>
+            <p></p>
+        </div>
+
+        <div class="rating-container" data-pagefind-weight="7">
+            <table class="rating-table">
+                <tr>
+                    <td class="rating-text">SteamVR</td>
+                    <td class="rating-text">Monado</td>
+                    <td class="rating-text">ALVR</td>
+                    <td class="rating-text">WiVRn</td>
+                </tr>
+                <tr>
+
+
+                    <td>
+                        
+                            <i class="rating rating-unknown fa-solid fa-circle-question icon-dark icon-size" ></i>
+                        
+                    </td>
+
+                    <td>
+                        
+                            <i class="rating rating-unknown fa-solid fa-circle-question icon-dark icon-size" ></i>
+                        
+                    </td>
+
+                    <td>
+                        
+                            <i class="rating rating-unknown fa-solid fa-circle-question icon-dark icon-size" ></i>
+                        
+                    </td>
+
+                    <td>
+                        
+                            <i class="rating rating-5 fa-solid fa-face-angry icon-dark icon-size" title="Rating: Crashes or won&#39;t start"></i>
+                        
+                    </td>
+                </tr>
+            </table>
+
+            <div class="device-info">
+                <p><strong>Device:</strong> Meta Quest 2</p>
+                <p><strong>GPU:</strong> Nvidia</p>
+                <p><strong>Distro:</strong> Bazzite</p>
+                <p><strong>Date:</strong> March 1, 2026</p>
+            </div>
+        </div>
+    </article>
+
+    <article class="game-card opinion-card">
+        <div class="game-info">
+            <div class="user-content"> 
+                <img  src="https://github.com/ScottCarammell.png" alt="Descripción de ScottCarammell">
+                <a href= "https://github.com/ScottCarammell"> ScottCarammell </a>
+            </div>
+            
+            <p data-pagefind-ignore><p>Crashes on the loading screen to the level after you obtain the pistol. No way to get past it. Unplayable.</p>
+</p>
+            <p></p>
+            <p></p>
+        </div>
+
+        <div class="rating-container" data-pagefind-weight="7">
+            <table class="rating-table">
+                <tr>
+                    <td class="rating-text">SteamVR</td>
+                    <td class="rating-text">Monado</td>
+                    <td class="rating-text">ALVR</td>
+                    <td class="rating-text">WiVRn</td>
+                </tr>
+                <tr>
+
+
+                    <td>
+                        
+                        
+                            <i class="rating rating-5 fa-solid fa-face-angry icon-dark icon-size" title="Rating: Crashes or won&#39;t start"></i>
+                        
+                    </td>
+
+                    <td>
+                        
+                            <i class="rating rating-unknown fa-solid fa-circle-question icon-dark icon-size" ></i>
+                        
+                    </td>
+
+                    <td>
+                        
+                            <i class="rating rating-unknown fa-solid fa-circle-question icon-dark icon-size" ></i>
+                        
+                    </td>
+
+                    <td>
+                        
+                            <i class="rating rating-unknown fa-solid fa-circle-question icon-dark icon-size" ></i>
+                        
+                    </td>
+                </tr>
+            </table>
+
+            <div class="device-info">
+                <p><strong>Device:</strong> Valve Index</p>
+                <p><strong>GPU:</strong> AMD</p>
+                <p><strong>Distro:</strong> Debian 13</p>
+                <p><strong>Date:</strong> February 24, 2026</p>
+            </div>
+        </div>
+    </article>
+
+    <article class="game-card opinion-card">
+        <div class="game-info">
+            <div class="user-content"> 
+                <img  src="https://github.com/firelad97.png" alt="Descripción de firelad97">
+                <a href= "https://github.com/firelad97"> firelad97 </a>
+            </div>
+            
+            <p data-pagefind-ignore><p>Just needs changing the compatibility proton to <code>GE-Proton10-xx</code>. The loading screens will appear blank, but game runs perfectly with no issues from my testing.</p>
+</p>
+            <p></p>
+            <p></p>
+        </div>
+
+        <div class="rating-container" data-pagefind-weight="7">
+            <table class="rating-table">
+                <tr>
+                    <td class="rating-text">SteamVR</td>
+                    <td class="rating-text">Monado</td>
+                    <td class="rating-text">ALVR</td>
+                    <td class="rating-text">WiVRn</td>
+                </tr>
+                <tr>
+
+
+                    <td>
+                        
+                            <i class="rating rating-unknown fa-solid fa-circle-question icon-dark icon-size" ></i>
+                        
+                    </td>
+
+                    <td>
+                        
+                            <i class="rating rating-unknown fa-solid fa-circle-question icon-dark icon-size" ></i>
+                        
+                    </td>
+
+                    <td>
+                        
+                            <i class="rating rating-unknown fa-solid fa-circle-question icon-dark icon-size" ></i>
+                        
+                    </td>
+
+                    <td>
+                        
+                            <i class="rating rating-1 fa-solid fa-face-laugh-beam icon-dark icon-size" title="Rating: Perfect"></i>
+                        
+                    </td>
+                </tr>
+            </table>
+
+            <div class="device-info">
+                <p><strong>Device:</strong> Vive Elite XR (Standalone)</p>
+                <p><strong>GPU:</strong> Nvidia</p>
+                <p><strong>Distro:</strong> CachyOS</p>
+                <p><strong>Date:</strong> February 7, 2026</p>
+            </div>
+        </div>
+    </article>
+
+    <article class="game-card opinion-card">
+        <div class="game-info">
+            <div class="user-content"> 
+                <img  src="https://github.com/ckschim.png" alt="Descripción de ckschim">
+                <a href= "https://github.com/ckschim"> ckschim </a>
+            </div>
+            
+            <p data-pagefind-ignore><p>I used the Pico Steam Link App directly with SteamVR. First try I had some flickering Issue, but then I changed the <strong>Rendering to Vulkan</strong> and now it runs perfectly (with the grey start screens though as others have mentioned).</p>
+</p>
+            <p></p>
+            <p></p>
+        </div>
+
+        <div class="rating-container" data-pagefind-weight="7">
+            <table class="rating-table">
+                <tr>
+                    <td class="rating-text">SteamVR</td>
+                    <td class="rating-text">Monado</td>
+                    <td class="rating-text">ALVR</td>
+                    <td class="rating-text">WiVRn</td>
+                </tr>
+                <tr>
+
+
+                    <td>
+                        
+                        
+                            <i class="rating rating-1 fa-solid fa-face-laugh-beam icon-dark icon-size" title="Rating: Perfect"></i>
+                        
+                    </td>
+
+                    <td>
+                        
+                            <i class="rating rating-unknown fa-solid fa-circle-question icon-dark icon-size" ></i>
+                        
+                    </td>
+
+                    <td>
+                        
+                            <i class="rating rating-unknown fa-solid fa-circle-question icon-dark icon-size" ></i>
+                        
+                    </td>
+
+                    <td>
+                        
+                            <i class="rating rating-unknown fa-solid fa-circle-question icon-dark icon-size" ></i>
+                        
+                    </td>
+                </tr>
+            </table>
+
+            <div class="device-info">
+                <p><strong>Device:</strong> Pico 4</p>
+                <p><strong>GPU:</strong> None</p>
+                <p><strong>Distro:</strong> CachyOS</p>
+                <p><strong>Date:</strong> January 17, 2026</p>
+            </div>
+        </div>
+    </article>
 
     <article class="game-card opinion-card">
         <div class="game-info">

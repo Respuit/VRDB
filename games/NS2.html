@@ -63,6 +63,18 @@
     
 
     
+    
+    
+
+    
+
+    
+        
+        
+        
+    
+
+    
         
         
         
@@ -241,6 +253,71 @@
 </div>
 
 <div class="container games-container" data-pagefind-ignore>
+
+    <article class="game-card opinion-card">
+        <div class="game-info">
+            <div class="user-content"> 
+                <img  src="https://github.com/TommiTheFirst.png" alt="Descripción de TommiTheFirst">
+                <a href= "https://github.com/TommiTheFirst"> TommiTheFirst </a>
+            </div>
+            
+            <p data-pagefind-ignore><p>Doesn't currently work on Wayland. However, you can edit the environment variables provided to your Minecraft launcher of choice and force XWayland to be used. If the launcher is packaged as Flatpak or uses an Electron runtime then you need to use a different method than the one listed below.<br>
+Unset the <code>WAYLAND_DISPLAY</code> environment variable then set either <code>QT_QPA_PLATFORM=xcb</code> for QT applications, <code>GDK_BACKEND=x11</code> for GDK applications, <code>SDL_VIDEO_DRIVER=x11</code> for SDL3 applications or <code>SDL_VIDEODRIVER=x11</code> for older SDL applications.<br>
+For Prism Launcher which uses QT I did the following: I duplicated it's desktop entry and gave it's name a generic suffix <code>(Prism Launcher X11)</code>. Then i changed the <code>Exec=</code> key from <code>Exec=prismlauncher %U</code> to <code>Exec=env -u WAYLAND_DISPLAY QT_QPA_PLATFORM=xcb prismlauncher %U</code> and just works.<br>
+I've only ever used WiVRn but I have no doubt that other PCVR streamer setups work just fine. Other than that it just works.<br>
+CPU: <code>AMD Ryzen 5 7600</code><br>
+GPU: <code>AMD Radeon RX 7700 XT</code><br>
+RAM: <code>Kingston FURY Beast 2x16 GiB DDR5-5200 MT/s CL36</code></p>
+</p>
+            <p></p>
+            <p></p>
+        </div>
+
+        <div class="rating-container" data-pagefind-weight="7">
+            <table class="rating-table">
+                <tr>
+                    <td class="rating-text">SteamVR</td>
+                    <td class="rating-text">Monado</td>
+                    <td class="rating-text">ALVR</td>
+                    <td class="rating-text">WiVRn</td>
+                </tr>
+                <tr>
+
+
+                    <td>
+                        
+                            <i class="rating rating-unknown fa-solid fa-circle-question icon-dark icon-size" ></i>
+                        
+                    </td>
+
+                    <td>
+                        
+                            <i class="rating rating-unknown fa-solid fa-circle-question icon-dark icon-size" ></i>
+                        
+                    </td>
+
+                    <td>
+                        
+                            <i class="rating rating-unknown fa-solid fa-circle-question icon-dark icon-size" ></i>
+                        
+                    </td>
+
+                    <td>
+                        
+                            <i class="rating rating-2 fa-solid fa-face-smile icon-dark icon-size" title="Rating: Requires manual configuration"></i>
+                        
+                    </td>
+                </tr>
+            </table>
+
+            <div class="device-info">
+                <p><strong>Device:</strong> Meta Quest 3</p>
+                <p><strong>GPU:</strong> AMD</p>
+                <p><strong>Distro:</strong> 7.3.0-2-cachyos</p>
+                <p><strong>Date:</strong> November 11, 2026</p>
+            </div>
+        </div>
+    </article>
 
     <article class="game-card opinion-card">
         <div class="game-info">

@@ -51,6 +51,26 @@
 
 
     
+        
+        
+        
+    
+    
+    
+
+    
+        
+        
+        
+    
+
+    
+        
+        
+        
+    
+
+    
     
     
 
@@ -92,7 +112,7 @@
             <td>
                 
                 
-                    <i class="rating rating-unknown fa-solid fa-circle-question icon-dark icon-size"></i>
+                    <i class="rating rating-2 fa-solid fa-face-smile icon-dark icon-size" title="Media: 2"></i>
                 
             </td>
 
@@ -114,7 +134,7 @@
                 
                 
                 
-                    <i class="rating rating-unknown fa-solid fa-circle-question icon-dark icon-size"></i>
+                    <i class="rating rating-5 fa-solid fa-face-angry icon-dark icon-size" title="Media: 5"></i>
                 
             </td>
         </tr>
@@ -177,6 +197,84 @@
 </div>
 
 <div class="container games-container" data-pagefind-ignore>
+
+    <article class="game-card opinion-card">
+        <div class="game-info">
+            <div class="user-content"> 
+                <img  src="https://github.com/zero2005.png" alt="Descripción de zero2005">
+                <a href= "https://github.com/zero2005"> zero2005 </a>
+            </div>
+            
+            <p data-pagefind-ignore><p>I was able to get this to work, however it requires a quite a bit of fiddling.<br>
+system:<br>
+CachyOS [7.0.11-1]<br>
+RTX 4090 [driver 610.43.02]<br>
+Intel 14700k<br>
+KDE Plasma/Wayland<br>
+First off, you need to run the game with Proton, I'm running proton experimental [bleed-edge].<br>
+I am using SteamLink with a Quest 3, its the only viable option that works for me, WiVRn and ALVR have always given me issues with frame stutter/pacing, SteamLink seems to have some sort of built-in ASW even though it reports it does not. In this case both WiVRn and ALVR have failed to launch/load for me.<br>
+This is the order that works for me:</p>
+<ol>
+<li>Launch Steam, and enter SteamLink with Quest 3</li>
+<li>Launch the War Thunder launcher from Steam. Ensure VR is ticked on.</li>
+<li>Wait for game to load, if it tries to load into &quot;theater mode&quot; back out and ensure properties are set to &quot;ask every time&quot; -- if possible select &quot;launch in SteamVR&quot; -- sometimes it loads directly into VR mode, sometimes not.</li>
+<li>IF it does not load into VR (only desktop mode) go to Options, Graphics, scroll down to bottom and ensure that &quot;VR&quot; checkbox is ON -- it will likely be grayed out and may be unable to be toggled.</li>
+<li>Select some option like anti-aliasing or reflex low latency and just change it temporarily, hit apply button. This should &quot;reset&quot; it to be into VR mode. You'll notice that the WT window will go blank on monitor, and should load the VR environment into your headset.<br>
+You should now be in VR mode ready to go.<br>
+my launch options:<br>
+PROTON_USE_NTSYNC=1 SDL_VIDEO_MINIMIZE_ON_FOCUS_LOSS=0 game-performance gamemoderun mangohud %command%</li>
+</ol>
+</p>
+            <p></p>
+            <p></p>
+        </div>
+
+        <div class="rating-container" data-pagefind-weight="7">
+            <table class="rating-table">
+                <tr>
+                    <td class="rating-text">SteamVR</td>
+                    <td class="rating-text">Monado</td>
+                    <td class="rating-text">ALVR</td>
+                    <td class="rating-text">WiVRn</td>
+                </tr>
+                <tr>
+
+
+                    <td>
+                        
+                        
+                            <i class="rating rating-2 fa-solid fa-face-smile icon-dark icon-size" title="Rating: Requires manual configuration"></i>
+                        
+                    </td>
+
+                    <td>
+                        
+                            <i class="rating rating-unknown fa-solid fa-circle-question icon-dark icon-size" ></i>
+                        
+                    </td>
+
+                    <td>
+                        
+                            <i class="rating rating-5 fa-solid fa-face-angry icon-dark icon-size" title="Rating: Crashes or won&#39;t start"></i>
+                        
+                    </td>
+
+                    <td>
+                        
+                            <i class="rating rating-5 fa-solid fa-face-angry icon-dark icon-size" title="Rating: Crashes or won&#39;t start"></i>
+                        
+                    </td>
+                </tr>
+            </table>
+
+            <div class="device-info">
+                <p><strong>Device:</strong> Quest 3</p>
+                <p><strong>GPU:</strong> Nvidia</p>
+                <p><strong>Distro:</strong> CachyOS</p>
+                <p><strong>Date:</strong> June 6, 2026</p>
+            </div>
+        </div>
+    </article>
 
     <article class="game-card opinion-card">
         <div class="game-info">
